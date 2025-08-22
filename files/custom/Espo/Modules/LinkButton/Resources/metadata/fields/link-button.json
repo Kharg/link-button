@@ -34,7 +34,8 @@
                 "openPopup",
                 "openModal",
                 "openEspoModal",
-                "quickCreate"
+                "quickCreate",
+                "buttonPressed"
             ],
             "view": "link-button:views/admin/field-manager/fields/mode"
         },
@@ -52,6 +53,12 @@
             "name": "confirmationText",
             "type": "text",
             "view": "link-button:views/admin/field-manager/fields/confirmation-text"
+        },
+        {
+            "name": "relationshipName",
+            "type": "varchar",
+            "tooltip": true,
+            "view": "link-button:views/admin/field-manager/fields/relationship-name"
         },
         {
             "name": "popupHeight",
